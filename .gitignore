@@ -1,0 +1,7 @@
+/raw_data
+/exports
+/.gld
+/.env
+/client_agent_pairs.jsonl
+/lite_conversation_training-1060.parquet
+/text.txt
